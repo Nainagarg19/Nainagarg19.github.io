@@ -1,0 +1,32 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies (if you add any)
+node_modules/
+package-lock.json
+
+# Build Output (if you add build tools)
+dist/
+build/
+
+# Environment Variables
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary Files
+.tmp/
+temp/
+.cache/
+
