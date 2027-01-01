@@ -43,7 +43,7 @@ Edit `config.js`. Key sections:
 - `navigation`: labels and ordering
 - `aboutMe`: greeting, bio, `profileImage`
 - `links`: `linkedin`, `github`, `leetcode`, `email`, `resume`
-- `experience`: timeline entries
+- `experience`: timeline entries; `highlights` is a list of bullet points (wrap text in `**` for bold)
 - `projects`: list with `title`, `description`, `tags`, `image`, `githubUrl`, `liveUrl`
 - `seo`: title, description, author, og image
 
