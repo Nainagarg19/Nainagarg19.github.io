@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1280" width="1920" height="1280" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">
+<rect width="1920" height="1280" fill="#101418"/>
+<g fill="none" stroke="#8a97a3" stroke-width="7"><path d="M560 390H640C720 390 700 640 780 640"/><path d="M560 890H640C720 890 700 640 780 640"/><path d="M1240 640H1370"/></g>
+<path d="M1365 615l45 25-45 25z" fill="#8a97a3"/>
+<g stroke-width="5"><rect x="110" y="280" width="450" height="220" rx="28" fill="#1a2128" stroke="#3b4752"/><rect x="110" y="780" width="450" height="220" rx="28" fill="#1a2128" stroke="#3b4752"/><rect x="780" y="480" width="460" height="320" rx="28" fill="#17324a" stroke="#4aa3e0"/><rect x="1410" y="480" width="400" height="320" rx="28" fill="#3a1c1a" stroke="#dc5a4e"/></g>
+<g fill="#fff" font-size="72"><text x="335" y="414">Supplier A</text><text x="335" y="914">Supplier B</text><text x="1010" y="625">Temporal</text><text x="1610" y="625">Redis</text></g>
+<g fill="#b9c4ce" font-size="54" font-weight="500"><text x="1010" y="715">lowest price</text><text x="1610" y="715">price filter</text></g></svg>
