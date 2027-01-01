@@ -768,8 +768,22 @@ function renderExperience(experiences) {
         const company = document.createElement('h4');
         company.textContent = exp.company;
 
-        const description = document.createElement('p');
-        description.textContent = exp.description;
+        // Bullet points from `highlights`; **text** is shown in bold
+        const description = document.createElement('ul');
+        description.className = 'timeline-highlights';
+        (exp.highlights || [exp.description]).forEach(point => {
+            const li = document.createElement('li');
+            point.split('**').forEach((part, i) => {
+                if (i % 2) {
+                    const strong = document.createElement('strong');
+                    strong.textContent = part;
+                    li.appendChild(strong);
+                } else {
+                    li.append(part);
+                }
+            });
+            description.appendChild(li);
+        });
 
         const tagsDiv = document.createElement('div');
         tagsDiv.className = 'timeline-tags';
