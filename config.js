@@ -1,8 +1,8 @@
 // Portfolio Configuration - Edit this file to customize all content
 const PORTFOLIO_CONFIG = {
     name: "Naina Garg",
-    title: "Software Development Engineer",
-    specialization: "Specializing in ReactJS, TypeScript, JavaScript, HTML5, CSS3, and modern web technologies.",
+    title: "Software Development Engineer II - Frontend",
+    specialization: "I build fast, data-heavy web apps with React, TypeScript and Node.js, including GenAI features.",
     availableForWork: true,
 
     // Centralized skills database with badges
@@ -29,6 +29,31 @@ const PORTFOLIO_CONFIG = {
             name: "TypeScript",
             class: "skill-typescript",
             badge: "https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white"
+        },
+        "Node.js": {
+            name: "Node.js",
+            class: "skill-nodejs",
+            badge: "https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
+        },
+        "Express": {
+            name: "Express",
+            class: "skill-express",
+            badge: "https://img.shields.io/badge/Express-404040?style=for-the-badge&logo=express&logoColor=white"
+        },
+        "Temporal": {
+            name: "Temporal",
+            class: "skill-temporal",
+            badge: "https://img.shields.io/badge/Temporal-141414?style=for-the-badge&logo=temporal&logoColor=white"
+        },
+        "Redis": {
+            name: "Redis",
+            class: "skill-redis",
+            badge: "https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"
+        },
+        "Docker": {
+            name: "Docker",
+            class: "skill-docker",
+            badge: "https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"
         },
         "Java": {
             name: "Java",
@@ -134,7 +159,7 @@ const PORTFOLIO_CONFIG = {
 
     aboutMe: {
         greeting: "Naina Garg 👋",
-        bio: "Frontend Development Expert with 3+ years of experience building high-performance web applications for global brands including Amazon, Mediamelon, and Incedo Inc. Specialized in ReactJS, TypeScript, JavaScript, HTML5, and CSS3, with proven results: 50% faster page loads, 30% reduced bundle sizes, and 90% faster feature delivery through modern tech stack optimization and AI-driven workflows. Expert in React Query, Redux, RESTful APIs, and performance optimization. Microsoft Azure AZ-900 certified and IEEE Top Coders Challenge winner. Passionate about writing clean, scalable code that delivers exceptional user experiences and drives business impact.",
+        bio: "Frontend engineer with 3.5+ years of experience building data-heavy web applications in React and TypeScript at MediaMelon and Incedo, after an internship at Amazon. Recent results: 50% faster page loads, 40% faster dashboards and a 30% smaller bundle. I also build GenAI features, including Gemini-powered error explanations and a conversational AI chatbot UI, and use AI tools like Claude Code in my daily workflow. Beyond the frontend, I work with Node.js, Python, FastAPI, Spring Boot and SQL. Microsoft Certified: Azure Fundamentals (AZ-900) and first prize in the IEEE Top Coders Challenge (intra-college).",
         profileImage: "assets/profile.jpeg"
     },
 
@@ -144,23 +169,35 @@ const PORTFOLIO_CONFIG = {
         github: "https://github.com/Nainagarg19",
         leetcode: "https://leetcode.com/u/naina_garg/",
         email: "mailto:gargnaina19@gmail.com",
-        resume: "/assets/Resume.pdf"
+        resume: "/assets/Naina_resume.pdf"
     },
 
     experience: [
         {
             date: "Oct 2024 - Present",
-            title: "Software Development Engineer - Frontend",
-            company: "Mediamelon",
-            description: "Developed high-performance data visualization platform for global OTT brands, transforming complex streaming analytics into actionable business insights. Optimized platform performance using React Query for 50% faster page loads and 30% reduced bundle size. Implemented Role-Based Access Control (RBAC) for enhanced security compliance. Built AI-powered real-time session viewer with timeline tracking, achieving 40% faster issue resolution. Integrated modern development tools, improving feature delivery by 90%.",
-            tags: ["ReactJS", "TypeScript", "JavaScript", "HTML5", "CSS3", "PrimeReact", "Highcharts", "Primeflex"],
+            title: "Software Development Engineer II - Frontend",
+            company: "MediaMelon",
+            highlights: [
+                "Engineered **low-latency visualizations** that turn complex streaming data into business insights for **global OTT brands**.",
+                "Boosted frontend speed with **React Query** caching, incremental fetching and merged widget queries (10 to 6): **50% faster page loads**, **40% faster dashboards** and a **30% smaller bundle**.",
+                "Integrated **Google Gemini** for AI-generated error explanations, and built an **AI-driven real-time session viewer** for **40% faster** issue resolution.",
+                "Architected **URL state persistence** so shared links reproduce the exact view, and built **Role-Based Access Control (RBAC)** into the UI.",
+                "Hardened production reliability with **Sentry** error tracking and **8-second timeouts** on real-time API calls.",
+                "Integrated AI tools like **Claude Code** into the workflow, boosting feature delivery and test coverage by **90%**."
+            ],
+            tags: ["ReactJS", "TypeScript", "JavaScript", "Node.js", "HTML5", "CSS3", "PrimeReact", "Highcharts", "PrimeFlex"],
             position: "left"
         },
         {
             date: "Mar 2023 - Sep 2024",
             title: "Software Engineer",
             company: "Incedo Inc.",
-            description: "Built and maintained frontend for Incedo Lighthouse decision automation platform, reducing UI defects by 20%. Developed conversational AI chatbot interface enabling intuitive user interactions. Implemented dark theme functionality to enhance user experience and accessibility. Achieved 80% code coverage through policy-as-code principles using Jest framework, ensuring robust platform reliability.",
+            highlights: [
+                "Built and maintained the frontend of Incedo Lighthouse's **decision automation platform**, cutting UI defects by **20%**.",
+                "Implemented the UI for a **conversational AI chatbot**, allowing users to perform actions and access information intuitively.",
+                "Enhanced UX with a **dark theme**, catering to user preferences and customizations.",
+                "Achieved **80% code coverage** by enforcing policy-as-code principles with **Jest**, ensuring platform reliability."
+            ],
             tags: ["HTML5", "CSS3", "JavaScript", "ReactJS", "Redux", "RESTful APIs", "JEST"],
             position: "right"
         },
@@ -168,7 +205,10 @@ const PORTFOLIO_CONFIG = {
             date: "Feb 2022 - Jun 2022",
             title: "Software Development Engineer Intern",
             company: "Amazon",
-            description: "Led migration of legacy KisanPOReceive tool from AngularJS to ReactJS, significantly improving maintainability and extensibility. Implemented ReactJS-based Meridian framework with modular architecture to manage 40,000+ orders, achieving 5x productivity improvement.",
+            highlights: [
+                "Led migration of the legacy **KisanPOReceive** tool from **AngularJS to ReactJS**, improving maintainability and extensibility.",
+                "Adopted the ReactJS-based **Meridian** framework's modular architecture to manage **40K+ orders** with **5x productivity**."
+            ],
             tags: ["HTML5", "CSS3", "JavaScript", "AngularJS", "ReactJS", "JEST"],
             position: "left"
         },
@@ -176,13 +216,24 @@ const PORTFOLIO_CONFIG = {
             date: "Feb 2021 - Jun 2021",
             title: "Data Mining Intern",
             company: "Volumetree Technologies",
-            description: "Developed Python web scraping solutions extracting data from 30,000 businesses at 200 records/minute. Delivered data-driven insights to leadership, reducing manual effort by 80% and enabling informed business decisions.",
+            highlights: [
+                "Designed and implemented **Python web scraping** scripts that extract data for **30,000 businesses** (200 records/minute).",
+                "Gave leadership data-driven insights and reduced manual effort by **80%**."
+            ],
             tags: ["Python", "Web Scraping", "Data Mining"],
             position: "right"
         }
     ],
 
     projects: [
+        {
+            title: "Hotel Offer Orchestrator",
+            description: "Built an Express and TypeScript service that fetches hotel offers from two mock suppliers, merges them in a Temporal workflow and keeps the lowest price when both list the same hotel. Results are stored in Redis for price-range filtering, and the whole stack runs with Docker Compose.",
+            tags: ["TypeScript", "Node.js", "Express", "Temporal", "Redis", "Docker"],
+            image: "assets/hotel-project.svg",
+            githubUrl: "https://github.com/Nainagarg19/Hotel-Offer-Orchestrator",
+            liveUrl: ""
+        },
         {
             title: "Smart Inventory Management System",
             description: "Engineered a scalable backend for a smart inventory management system using SpringBoot (Java, RESTful APIs, NeonDB), featuring role-based access control for enhanced security (Admin/Employee personas). Implemented godown management with employee assignment, comprehensive inwards/outwards tracking for stock analysis.",
@@ -207,15 +258,15 @@ const PORTFOLIO_CONFIG = {
     },
 
     footer: {
-        copyright: "2025 Naina Garg. All rights reserved."
+        copyright: "2027 Naina Garg. All rights reserved."
     },
 
     seo: {
-        title: "Software Development Engineer - Naina Garg",
-        description: "Software Development Engineer specializing in frontend development. Expert in ReactJS, TypeScript, JavaScript, HTML5, CSS3, and modern web technologies.",
+        title: "Naina Garg - Software Development Engineer II (Frontend)",
+        description: "Frontend engineer with 3.5+ years of experience building fast, data-heavy web apps in React, TypeScript and Node.js, including GenAI features.",
         author: "Naina Garg",
         ogImage: "assets/profile.jpeg",
-        ogImageAlt: "Software Development Engineer - Naina Garg"
+        ogImageAlt: "Naina Garg - Software Development Engineer II (Frontend)"
     }
 };
 
