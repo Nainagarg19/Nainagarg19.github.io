@@ -169,7 +169,7 @@ const PORTFOLIO_CONFIG = {
         github: "https://github.com/Nainagarg19",
         leetcode: "https://leetcode.com/u/naina_garg/",
         email: "mailto:gargnaina19@gmail.com",
-        resume: "/assets/Naina_resume.pdf"
+        resume: "/assets/Naina_Garg_Resume.pdf"
     },
 
     experience: [
@@ -213,6 +213,17 @@ const PORTFOLIO_CONFIG = {
             position: "left"
         },
         {
+            date: "Feb 2021 - Jul 2021",
+            title: "High Performance Computing Intern",
+            company: "Centre for Development of Advanced Computing (C-DAC)",
+            highlights: [
+                "Worked on the project **Julia - HPC Programming Language analysis**.",
+                "Implemented **multi-threaded programming** in the Julia programming language."
+            ],
+            tags: ["Julia", "High Performance Computing"],
+            position: "right"
+        },
+        {
             date: "Feb 2021 - Jun 2021",
             title: "Data Mining Intern",
             company: "Volumetree Technologies",
@@ -221,7 +232,7 @@ const PORTFOLIO_CONFIG = {
                 "Gave leadership data-driven insights and reduced manual effort by **80%**."
             ],
             tags: ["Python", "Web Scraping", "Data Mining"],
-            position: "right"
+            position: "left"
         }
     ],
 
